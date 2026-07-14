@@ -1,5 +1,18 @@
-# 💫 About Me:
-I'm pursuing BCA from Manipal University Jaipur<br>I'm exploring Full Stack Development 
+# Hi there, I'm Mangalam Kumar (Mag) 👋
+
+I am a Bachelor of Computer Applications (BCA) student at Manipal University Jaipur, deeply passionate about building modern web applications. I'm currently focused on mastering full-stack development and creating clean, user-centric software.
+
+## 🚀 About Me
+- 🎓 Pursuing my BCA at Manipal University Jaipur.
+- 💻 Specialized in full-stack web development with a strong focus on the MERN stack (`MongoDB`, `Express.js`, `React`, `Node.js`), `Next.js`, and `Tailwind CSS`.
+- 🛠️ Proficient in programming languages like `JavaScript`.
+- 📊 Beyond coding, I love analyzing cricket analytics.
+
+## 🛠️ Tech Stack & Tools
+- **Frontend:** React, Next.js, Tailwind CSS, JavaScript, HTML5, CSS3, Bootstrap
+- **Backend & Database:** Node.js, Express.js, MongoDB
+- **Languages:** JavaScript
+- **Version Control:** Git & GitHub
 
 
 ## 🌐 Socials:
